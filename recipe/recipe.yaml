@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: parcels
-  version: "4.0.3"
+  version: "4.0.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/Parcels-code/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: 440c327203565ff195fd48f4575fc8f728fd228215df16b4844dcdd1bb83590a
+  sha256: a74b659ccd43358e26816ea76d7f06a491544b449b3581c7baea349c1cd42521
 
 build:
   number: 0
