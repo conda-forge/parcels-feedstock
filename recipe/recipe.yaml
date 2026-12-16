@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: parcels
-  version: "4.0.4"
+  version: "4.0.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/Parcels-code/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: a74b659ccd43358e26816ea76d7f06a491544b449b3581c7baea349c1cd42521
+  sha256: e607ce9618405b91a41c5b9336237b598747cf1fb2db63db764f8bad09ba2cc3
 
 build:
   number: 0
@@ -28,6 +28,7 @@ requirements:
     - wheel
   run:
     - python >=${{ python_min }}
+    - array-api-compat >=1.16
     - cf_xarray >=0.10.0
     - cftime >=1.6.3
     - dask >=2025.7.0
